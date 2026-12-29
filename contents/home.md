@@ -3,9 +3,10 @@
 [![dinggaoliu](https://img.shields.io/badge/dinggaoliu-github-blue?logo=github)](https://github.com/dinggaoliu)
 ![Last update](https://img.shields.io/github/last-commit/dinggaoliu/dinggaoliu.github.io?label=Last%20update&branch=main)
 
-He's now a visiting Ph.D. student at the Faculty of Forestry & Environmental Stewardship, The University of British Columbia, Vancouver, Canada.
-- He is currently a Ph.D. Candidate in the College of Forestry at Fujian Agriculture and Forestry University, Fuzhou China. 
-- Supervisor: Prof. Zhenpeng Tang (唐振鹏 教授), College of Economics and Management, Fujian Agriculture and Forestry University
+- He's now a visiting Ph.D. student at the Faculty of Forestry & Environmental Stewardship, The University of British Columbia, Vancouver, Canada.
+  - Host Supervisors: Prof. Hamish van der Ven (Department of Wood Science) and Prof. Guangyu Wang (王光玉 教授, Department of Forest Resources Management)
+- He is currently a Ph.D. Candidate in the College of Forestry at Fujian Agriculture and Forestry University, Fuzhou, China.
+  - Supervisor: Prof. Zhenpeng Tang (唐振鹏 教授), College of Economics and Management, Fujian Agriculture and Forestry University
 
 ## Contact
 Email: dinggao.liu@fafu.edu.cn \
@@ -38,13 +39,15 @@ https://www.linkedin.com/in/dinggaoliu
 **Visiting Ph.D. Student (Joint Training Program)** \
 Faculty of Forestry & Environmental Stewardship \
 University of British Columbia, Vancouver, Canada \
-Dec. 2025 – Jan. 2027.
+Dec. 2025 – Jan. 2027. \
+Supervisor: Prof. Hamish van der Ven and Prof. Guangyu Wang
 
 
 **Pursing Ph.D. in Forest Management** \
 College of Forestry \
 Fujian Agriculture and Forestry University, Fuzhou, China \
-Sep. 2023 – present.
+Sep. 2023 – present. \
+Supervisor: Prof. Zhenpeng Tang (唐振鹏 教授)
 
 
 **M.Sc. in Bioengineering (Bioinformatics direction)** \
